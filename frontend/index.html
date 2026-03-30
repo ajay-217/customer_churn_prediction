@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Churn Predictor</title>
+    <script src="app.js"></script>
+</head>
+<body>
+    <h1>Customer Churn Prediction</h1>
+
+    <form id="churnForm">
+        <label>Monthly Charges:</label>
+        <input type="number" id="charges"><br><br>
+
+        <label>Tenure:</label>
+        <input type="number" id="tenure"><br><br>
+
+        <button type="button" onclick="predict()">Predict</button>
+    </form>
+
+    <div id="result"></div>
+</body>
+</html>
